@@ -1,0 +1,4 @@
+{
+  "query": "BRCA1[gene] AND human[organism]",
+  "maxResults": 3
+}

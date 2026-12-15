@@ -1,0 +1,7 @@
+{
+  "gene_id": "672",
+  "query": "BRCA1[gene] AND human[organism]",
+  "record_url": "https://www.ncbi.nlm.nih.gov/gene/672",
+  "source": "NCBI Gene",
+  "scraped_at": "2026-12-15T22:48:00+00:00"
+}

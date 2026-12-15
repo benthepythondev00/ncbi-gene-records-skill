@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/ncbi-gene-records-scraper",
+  "actor_id": "vNdudrDw6jDarf09x",
+  "name": "ncbi-gene-records-scraper",
+  "title": "NCBI Gene Records Scraper",
+  "description": "Collect NCBI Gene records and export gene id, query, source, scraped at as structured JSON, CSV or Excel data.",
+  "categories": [
+    "OTHER",
+    "DEVELOPER_TOOLS",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/ncbi-gene-records-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/ncbi-gene-records-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/ncbi-gene-records-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.0025,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 123,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~ncbi-gene-records-scraper"
+}

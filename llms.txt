@@ -1,0 +1,29 @@
+# NCBI Gene Records Agent Skill
+
+> Portable SKILL.md skill for searching NCBI Gene with Entrez queries and returning gene IDs with NCBI record URLs through the NCBI Gene Records Scraper Apify Actor, with optional free gene summary enrichment.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/ncbi-gene-records-skill --skill ncbi-gene-records -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/ncbi-gene-records-skill/main/skills/ncbi-gene-records/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/ncbi-gene-records-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/ncbi-gene-records-scraper
+
+## What it does
+
+- Inputs: `query` (NCBI Gene search expression) and `maxResults` (1-1000, default 3 in the Actor)
+- Returns one JSON row per gene: `gene_id`, `query`, `record_url`, `source`, `scraped_at`
+- Optional `--enrich` adds `symbol`, `gene_name`, `organism`, `chromosome`, `map_location` and `aliases` from NCBI esummary
+- Bundled CLI: `skills/ncbi-gene-records/scripts/query_ncbi_gene.py` (standard library only, dry run supported)
+- Pricing: $0.0025 per returned result plus $0.00005 start event on the Apify Free plan; cap each run with `maxTotalChargeUsd`
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/ncbi-gene-records-skill/main/skills/ncbi-gene-records/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/ncbi-gene-records-skill/main/skills/ncbi-gene-records/references/output-fields.md
+- Query syntax: https://raw.githubusercontent.com/benthepythondev00/ncbi-gene-records-skill/main/skills/ncbi-gene-records/references/ncbi-query-syntax.md
+- Repository: https://github.com/benthepythondev00/ncbi-gene-records-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev
